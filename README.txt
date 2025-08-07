@@ -13,3 +13,5 @@
 3. Train model (on PC or with Teachable Machine)
 4. Copy `model.tflite` to `models/`
 5. Classify: `python scripts/classify_leaf.py`
+
+https://studio.edgeimpulse.com/public/760555/live
